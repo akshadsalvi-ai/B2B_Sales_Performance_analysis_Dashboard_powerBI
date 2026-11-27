@@ -35,19 +35,23 @@ The report is built on a relational star-schema data model connecting transactio
 * **Total Closed Revenue by Month:** Two-tone area chart tracking monthly revenue trends and seasonal peaks across FY2017.
 * **Total Closed Revenue by Regional Office:** Donut chart comparing revenue share across **West**, **Central**, and **East** offices.
 * **Product Performance Breakdown:** Column chart and summary matrix displaying unit price, total deals, won deals, win rate, and closed revenue per product.
+![Screenshot 2026-11-27 123454.png](https://github.com/akshadsalvi-ai/B2B_Sales_Performance_analysis_Dashboard_powerBI/blob/main/Screenshot%202026-11-27%20123454.png)
 
 ### 3. Sales Cycle & Velocity
 * **Pipeline Funnel:** Visualizes deal progression and drop-off across pipeline stages.
 * **Win vs. Loss Ratio by Product:** 100% stacked horizontal bar chart comparing conversion success across every GTX and MG model.
 * **Closed Deal Volume by Speed & Outcome:** Breaks down won and lost deals across `Fast`, `Moderate`, and `Slow` closing tiers.
+![Screenshot 2026-11-27 123526.png](https://github.com/akshadsalvi-ai/B2B_Sales_Performance_analysis_Dashboard_powerBI/blob/main/Screenshot%202026-11-27%20123526.png)
 
 ### 4. Team Performance Dashboard
 * **Team Productivity KPIs:** Total Sales Reps (**35**), Deals Per Rep (**251.43**), Won Deals Per Rep (**121.09**), and Revenue Per Rep (**$285.87K**).
 * **Revenue by Manager Team:** Column chart comparing total closed revenue generated under each sales manager.
 * **Sales Representative Leaderboard & Detail Grid:** Conditional-formatted performance table and efficiency quadrant analysis evaluating deal volume against win rate.
+![Screenshot 2026-11-27 123619.png](https://github.com/akshadsalvi-ai/B2B_Sales_Performance_analysis_Dashboard_powerBI/blob/main/Screenshot%202026-11-27%20123619.png)
 
 ### 5. Client & Market Segmentation
 * **Industry Sector Analysis:** Evaluates revenue concentration, account coverage, and top B2B client accounts across industry verticals.
+![Screenshot 2026-11-27 123655.png](https://github.com/akshadsalvi-ai/B2B_Sales_Performance_analysis_Dashboard_powerBI/blob/main/Screenshot%202026-11-27%20123655.png)
 
 ### 6. Interactive Drill-Through & Custom Tooltips
 * **Product & Deal Drill-Through:** Dedicated detail page allowing users to right-click any product or deal category to inspect granular deal records and top reps, complete with a dynamic `←` Back button.
